@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.1">
+  <diagram name="Page-1" id="4ns2IBWpnBHDs9nFZo2E">
+    <mxGraphModel dx="1094" dy="650" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XF5dD20HKMXBcfDSHoXp-2" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;strokeColor=default;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Customer&lt;/h1&gt;&lt;p&gt;customer_ID&lt;/p&gt;&lt;p&gt;customer_first_name&lt;/p&gt;&lt;p&gt;customer_last_name&lt;/p&gt;&lt;p&gt;&lt;b&gt;customer_postal_code&lt;/b&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="180" x="100" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="XF5dD20HKMXBcfDSHoXp-3" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;strokeColor=default;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Postal Data&lt;/h1&gt;&lt;div&gt;&lt;b&gt;postal_code_3&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;city&lt;/div&gt;&lt;div&gt;district&lt;/div&gt;&lt;div&gt;population&lt;/div&gt;&lt;div&gt;median_household_income&lt;/div&gt;&lt;div&gt;percent_under_14&lt;/div&gt;&lt;div&gt;percent_over_65&lt;/div&gt;&lt;div&gt;labour_force&lt;/div&gt;&lt;div&gt;11_agriculture_forestry_fishing_hunting&lt;/div&gt;&lt;div&gt;21_mining_quarrying_oil_gas_extraction&lt;/div&gt;&lt;div&gt;22_utilities&lt;/div&gt;&lt;div&gt;23_construction&lt;/div&gt;&lt;div&gt;31_33_manufacturing&lt;/div&gt;&lt;div&gt;41_wholesale_trade&lt;/div&gt;&lt;div&gt;44_45_retail_trade&lt;/div&gt;&lt;div&gt;48_49_transportation_warehousing&lt;/div&gt;&lt;div&gt;51_information_cultural_industries&lt;/div&gt;&lt;div&gt;52_finance_insurance&lt;/div&gt;&lt;div&gt;53_real_estate_rental_leasing&lt;/div&gt;&lt;div&gt;54_professional_scientific_technical_services&lt;/div&gt;&lt;div&gt;55_management_of_companies_enterprises&lt;/div&gt;&lt;div&gt;56_administrative_support_waste_management_remediation_services&lt;/div&gt;&lt;div&gt;61_educational_services&lt;/div&gt;&lt;div&gt;62_health_care_social_assistance&lt;/div&gt;&lt;div&gt;71_arts_entertainment_recreation&lt;/div&gt;&lt;div&gt;72_accommodation_food_services&lt;/div&gt;&lt;div&gt;81_other_services&lt;/div&gt;&lt;div&gt;91_public_administration&lt;/div&gt;&lt;div&gt;latitude&lt;/div&gt;&lt;div&gt;longitude&lt;/div&gt;" vertex="1">
+          <mxGeometry height="510" width="390" x="360" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="XF5dD20HKMXBcfDSHoXp-4" edge="1" parent="1" source="XF5dD20HKMXBcfDSHoXp-2" style="endArrow=classic;html=1;rounded=0;entryX=-0.003;entryY=0.122;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.006;exitY=0.894;exitDx=0;exitDy=0;exitPerimeter=0;shape=link;" target="XF5dD20HKMXBcfDSHoXp-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="420" as="sourcePoint" />
+            <mxPoint x="490" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XF5dD20HKMXBcfDSHoXp-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="320" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="XF5dD20HKMXBcfDSHoXp-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="many" vertex="1">
+          <mxGeometry height="30" width="60" x="270" y="250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
